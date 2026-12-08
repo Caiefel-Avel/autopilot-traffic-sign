@@ -9,7 +9,7 @@ Proyek Akhir (UAS) Mata Kuliah **Pengantar Kecerdasan Buatan (Artificial Intelli
 | **Aisyah Bondan Ayu** | `@aisyahbondanayu` | `Aisyah.ipynb` | Simulasi demo prediksi model akhir & integrasi sistem |
 | **Angela Rachel** | `@audrichel` | `Rachel.ipynb` | Eksplorasi visual, normalisasi matriks piksel, dan *train-test split* |
 | **Caiefel Avel** | `@Caiefel-Avel` | `Avel.ipynb` | Manajemen repositori, pelatihan model SVM, dan penyimpanan model |
-| **David** | - | `David.ipynb` | Pengujian akurasi model, *classification report*, dan *Confusion Matrix* |
+| **David** | '@davidalfiann 123-dotcom | `David.ipynb` | Pengujian akurasi model, *classification report*, dan *Confusion Matrix* |
 
 ---
 
@@ -33,4 +33,4 @@ Model SVM yang dilatih mencapai tingkat akurasi pengujian sebesar **~98.6%** pad
 ## 🚀 Cara Menjalankan Kode
 1. Klik salah satu file notebook (`.ipynb`) di atas.
 2. Klik tombol **"Open in Colab"** di bagian atas halaman untuk membuka dan menjalankan kode langsung melalui Google Colaboratory.
-3.
+3.Jalankan seluruh sel kode secara berurutan dengan mengklik menu **Runtime > Run all**.
